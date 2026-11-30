@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![[4K] 5 Hours Fireplace & Hourly Vintage Clock Chime | Sleep, Relax, Focus | White Noise / ASMR](https://ytcards.demolab.com/?id=vtnpQ00zVDk&title=%5B4K%5D+5+Hours+Fireplace+%26+Hourly+Vintage+Clock+Chime+%7C+Sleep%2C+Relax%2C+Focus+%7C+White+Noise+%2F+ASMR&lang=en&timestamp=1795889706&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "[4K] 5 Hours Fireplace & Hourly Vintage Clock Chime | Sleep, Relax, Focus | White Noise / ASMR")](https://www.youtube.com/watch?v=vtnpQ00zVDk)
+[![5 Hours Coffee Shop Ambience | 50/10 Pomodoro Timer (5 Sets) | Study, Work, Deep Focus](https://ytcards.demolab.com/?id=CCVRZVHN67s&title=5+Hours+Coffee+Shop+Ambience+%7C+50%2F10+Pomodoro+Timer+%285+Sets%29+%7C+Study%2C+Work%2C+Deep+Focus&lang=en&timestamp=1795981517&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "5 Hours Coffee Shop Ambience | 50/10 Pomodoro Timer (5 Sets) | Study, Work, Deep Focus")](https://www.youtube.com/watch?v=CCVRZVHN67s)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
