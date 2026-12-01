@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![5 Hours Coffee Shop Ambience | 50/10 Pomodoro Timer (5 Sets) | Study, Work, Deep Focus](https://ytcards.demolab.com/?id=CCVRZVHN67s&title=5+Hours+Coffee+Shop+Ambience+%7C+50%2F10+Pomodoro+Timer+%285+Sets%29+%7C+Study%2C+Work%2C+Deep+Focus&lang=en&timestamp=1795981517&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "5 Hours Coffee Shop Ambience | 50/10 Pomodoro Timer (5 Sets) | Study, Work, Deep Focus")](https://www.youtube.com/watch?v=CCVRZVHN67s)
+[![10 Hours Night Rain with Black Screen | Relax, Deep Sleep, Insomnia Relief | White Noise / ASMR](https://ytcards.demolab.com/?id=IJEuxODxT5s&title=10+Hours+Night+Rain+with+Black+Screen+%7C+Relax%2C+Deep+Sleep%2C+Insomnia+Relief+%7C+White+Noise+%2F+ASMR&lang=en&timestamp=1796128541&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Night Rain with Black Screen | Relax, Deep Sleep, Insomnia Relief | White Noise / ASMR")](https://www.youtube.com/watch?v=IJEuxODxT5s)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
