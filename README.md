@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![10 Hours Rain Sounds | 50/10 Pomodoro Timer (10 Sets) | Study, Work, Deep Focus](https://ytcards.demolab.com/?id=fEBcP8SO9m8&title=10+Hours+Rain+Sounds+%7C+50%2F10+Pomodoro+Timer+%2810+Sets%29+%7C+Study%2C+Work%2C+Deep+Focus&lang=en&timestamp=1796432411&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Rain Sounds | 50/10 Pomodoro Timer (10 Sets) | Study, Work, Deep Focus")](https://www.youtube.com/watch?v=fEBcP8SO9m8)
+[![10 Hours Under the Stars & 10Hz Alpha Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats](https://ytcards.demolab.com/?id=pB7T-mBCwrw&title=10+Hours+Under+the+Stars+%26+10Hz+Alpha+Waves+%7C+Memory%2C+Meditation%2C+Healing+%7C+Lo-fi+%2F+Binaural+Beats&lang=en&timestamp=1796511633&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Under the Stars & 10Hz Alpha Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats")](https://www.youtube.com/watch?v=pB7T-mBCwrw)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
