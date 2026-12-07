@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![10 Hours Under the Stars & 10Hz Alpha Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats](https://ytcards.demolab.com/?id=pB7T-mBCwrw&title=10+Hours+Under+the+Stars+%26+10Hz+Alpha+Waves+%7C+Memory%2C+Meditation%2C+Healing+%7C+Lo-fi+%2F+Binaural+Beats&lang=en&timestamp=1796511633&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Under the Stars & 10Hz Alpha Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats")](https://www.youtube.com/watch?v=pB7T-mBCwrw)
+[![10 Hours Long Way & 6 Hz Theta Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats](https://ytcards.demolab.com/?id=K-GuFF5irqg&title=10+Hours+Long+Way+%26+6+Hz+Theta+Waves+%7C+Memory%2C+Meditation%2C+Healing+%7C+Lo-fi+%2F+Binaural+Beats&lang=en&timestamp=1796603438&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Long Way & 6 Hz Theta Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats")](https://www.youtube.com/watch?v=K-GuFF5irqg)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
