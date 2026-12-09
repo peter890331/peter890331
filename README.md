@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![10 Hours Night Train Sounds & Hourly Steam Whistle | Sleep, Relax, Focus | White Noise / ASMR](https://ytcards.demolab.com/?id=LNAZZkjh7e0&title=10+Hours+Night+Train+Sounds+%26+Hourly+Steam+Whistle+%7C+Sleep%2C+Relax%2C+Focus+%7C+White+Noise+%2F+ASMR&lang=en&timestamp=1796695209&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Night Train Sounds & Hourly Steam Whistle | Sleep, Relax, Focus | White Noise / ASMR")](https://www.youtube.com/watch?v=LNAZZkjh7e0)
+[![10 Hours Library Ambience & Hourly Stamp Sound | Sleep, Relax, Focus | White Noise / ASMR](https://ytcards.demolab.com/?id=3Q9eXzCuWaY&title=10+Hours+Library+Ambience+%26+Hourly+Stamp+Sound+%7C+Sleep%2C+Relax%2C+Focus+%7C+White+Noise+%2F+ASMR&lang=en&timestamp=1796767219&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "10 Hours Library Ambience & Hourly Stamp Sound | Sleep, Relax, Focus | White Noise / ASMR")](https://www.youtube.com/watch?v=3Q9eXzCuWaY)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
