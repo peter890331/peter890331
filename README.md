@@ -87,5 +87,5 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 
 Copyright © Peter Yu
 
-![Views](https://komarev.com/ghpvc/?username=peter890331&style=flat&color=blue&label=PROFILE+VIEWS)
+[![Views](https://komarev.com/ghpvc/?username=peter890331&style=flat&color=blue&label=PROFILE+VIEWS)](https://github.com/peter890331)
 
