@@ -77,7 +77,7 @@ YouTube 頻道：Aether Audio (White Noise / ASMR)<br>
 <a href="https://www.youtube.com/@AetherAudio-WhiteNoise"><img src="https://img.shields.io/badge/YouTube-View_Channel-red?logo=youtube" alt="YouTube"></a><br>
 
 <!-- BEGIN YOUTUBE-CARDS -->
-[![5 Hours Fireplace | 25/05 Pomodoro Timer (10 Sets) | Study, Work, Deep Focus](https://ytcards.demolab.com/?id=JOHEGkSPaZI&title=5+Hours+Fireplace+%7C+25%2F05+Pomodoro+Timer+%2810+Sets%29+%7C+Study%2C+Work%2C+Deep+Focus&lang=en&timestamp=1797177604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "5 Hours Fireplace | 25/05 Pomodoro Timer (10 Sets) | Study, Work, Deep Focus")](https://www.youtube.com/watch?v=JOHEGkSPaZI)
+[![5 Hours Memories & 6 Hz Theta Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats](https://ytcards.demolab.com/?id=gQAnTBjffLA&title=5+Hours+Memories+%26+6+Hz+Theta+Waves+%7C+Memory%2C+Meditation%2C+Healing+%7C+Lo-fi+%2F+Binaural+Beats&lang=en&timestamp=1797782427&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=2&width=350&border_radius=5 "5 Hours Memories & 6 Hz Theta Waves | Memory, Meditation, Healing | Lo-fi / Binaural Beats")](https://www.youtube.com/watch?v=gQAnTBjffLA)
 <!-- END YOUTUBE-CARDS -->
 </li>
 </ol>
